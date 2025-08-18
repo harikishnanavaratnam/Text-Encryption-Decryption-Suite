@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Package>
+    <DisplayName>Text Encryption and Decryption Suite</DisplayName>
+    <Description>A comprehensive C++ GUI application for encrypting and decrypting text using classical ciphers.</Description>
+    <Version>1.0.0</Version>
+    <ReleaseDate>2025-08-08</ReleaseDate>
+    <Default>true</Default>
+</Package>

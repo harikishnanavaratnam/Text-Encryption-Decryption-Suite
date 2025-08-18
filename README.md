@@ -6,7 +6,6 @@ A comprehensive C++ GUI application built with Qt that implements multiple class
 
 This application provides a user-friendly interface for encrypting and decrypting text messages using various classical cryptographic algorithms. It's designed for educational purposes, cryptography enthusiasts, and anyone interested in understanding how different encryption methods work.
 
-> **📁 New Folder Structure**: The project has been reorganized with a logical folder structure for better organization and maintainability.
 
 ## 🖼️ Application Interface
 
